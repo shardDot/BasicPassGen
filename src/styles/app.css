@@ -1,0 +1,122 @@
+.app {
+    height: 600px;
+    width: 500px;
+    background-color: #1F2937;
+    color: #FFFFFF;
+    padding: 100px 52px;
+    border-radius: 12px;
+}
+
+#hero-text {
+    font-size: 40px;
+    font-family: 'Karla';
+    margin-bottom: 10px;
+}
+
+#hero-text > span {
+    color: #10B981;
+}
+
+#sub-hero {
+    margin-bottom: 50px;
+    font-family: 'Inter';
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+#gen-btn{
+    background-color: #10B981;
+    color: #FFFFFF;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    font-family: 'Inter';
+    font-size: 16px;
+    transition: transform 0.250s ease;
+}
+
+#gen-btn:hover {
+    cursor: pointer;
+}
+
+#gen-btn:active {
+    transform: scale(0.97);
+}
+
+#settings-btn {
+    background-color: #10B981;
+    height: 38px;
+    width: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    border: none;
+    transition: transform 0.250s ease;
+}
+
+#settings-btn:hover {
+    cursor: pointer;
+}
+
+#settings-btn:active {
+    transform: scale(0.97);
+}
+
+#settings-btn img{
+    width: 24px;
+    filter: invert();
+    height: 24px;
+}
+
+.divider {
+    border: 1px solid #2F3E53;
+    margin-block: 35px;
+}
+
+.password-generated {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+#password-one, #password-two, #length-set {
+    background-color: #273549;
+    width: 211px;
+    border-radius: 6px;
+    text-align: center;
+    padding: 12px;
+    height: 45px;
+    margin-bottom: 35px;
+}
+
+.settings-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    text-align: left;
+    border-top: 2px solid #2F3E53;
+    padding-top: 35px;
+}
+
+#length-set-label {
+    font-family: 'Inter';
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+#length-set {
+    border: none;
+    color: #FFFFFF;
+    font-size: 16px;
+}
+
+.hidden {
+    display: none;
+}
+

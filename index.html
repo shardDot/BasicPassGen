@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="src/styles/index.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+
+    <h1 id="hero-text">
+      Generate a<br>
+      <span>random password</span>
+    </h1>
+
+    <p id="sub-hero">Never use an insecure password again.</p>
+
+    <div class="buttons">
+      <button id="gen-btn">Generate passwords</button>
+        <button id="settings-btn">
+          <img src="src/images/image.png" alt="">
+        </button>
+    </div>
+    
+
+    <div class="divider"></div>
+
+    <div class="password-generated">
+      <p id="password-one"></p>
+      <p id="password-two"></p>
+    </div>
+
+
+    <div class="settings-panel hidden">
+      <label id="length-set-label" for="length-set">Length</label>
+      <input id="length-set" type="number" value="12" placeholder="Max: 14">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
